@@ -1,0 +1,6 @@
+@RegistrationEmailAPI_HostAddress = http://localhost:5157
+
+GET {{RegistrationEmailAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
